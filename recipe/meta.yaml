@@ -3,7 +3,7 @@
 
 package:
   name: r-skpr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 102eb828196af5452579da5322e705d868841a85aa309f6469f2bb4c11957a36
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
